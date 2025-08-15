@@ -1,0 +1,119 @@
+:root {
+    --primary-color: #00c2cb;
+    --background-color: #1c1c1c;
+    --text-color: #ffffff;
+    --white-color: #fff;
+    --danger-color: #e74c3c;
+    --secondary-color: #3498db;
+    --accent-color: #8e44ad;
+    --dark-color: #000;
+    --button-radius: 8px;
+    --customise-font-family: 'Times New Roman', sans-serif;
+}
+
+* {
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: var(--customise-font-family); 
+  }
+
+  html {
+    font-size: 18px; 
+    scroll-padding-top: 7.5rem;
+  }
+
+  body {
+    background: linear-gradient(
+      to right,
+      #ca6666,
+      #c03c3c
+    ); 
+    color: var(--text-color); 
+    position: ; 
+    line-height: 1.7; 
+    overflow-x: hidden; 
+}
+
+body{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+a{
+    text-decoration: none; 
+    text-shadow: #00c2cb;
+}
+
+header{
+    padding: 20px;
+    text-align: center;
+    font-size: 30px;
+}
+
+i:hover {
+    color: #c50505;
+}
+
+ table td{
+    width: 400px;
+    padding-right: 10px;
+    vertical-align: top;
+ }
+
+ table tr td:nth-child(2){
+    padding-left: 10px;
+    vertical-align: top;
+ }
+
+ .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+  }
+  
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  #iletisim{
+    border-collapse: collapse;
+    width: 400px;
+    margin: 20px auto;
+    background-color: #e69999;
+    box-shadow: 0px 4px 8px rgba(66, 47, 47, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    border-width: 15px;
+  }
+    
+  button{
+    font-size: 20px;
+  }
+
+  button:hover{
+    color: #ff0000;
+  }
+
+  label{
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+  }
+  #backToTopBtn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 40px;
+    color: #36010b;
+    cursor: pointer;
+    transition: color 0.3s, transform 0.3s;
+  }
+  
+  #backToTopBtn:hover{
+    color: #ff1a3c;
+    transform: scale(1.2);
+
+  }
+  
